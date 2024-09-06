@@ -14,7 +14,11 @@
 
 # Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=aws,bash,codepen,css,discord,docker,figma,git,github,githubactions,gmail,html,js,jest,kubernetes,latex,linkedin,linux,md,nextjs,nodejs,notion,npm,p5js,ps,postgres,postman,powershell,raspberrypi,react,redhat,redis,robloxstudio,rust,stackoverflow,sequelize,svg,tailwind,threejs,twitter,ts,ubuntu,vercel,visualstudio,vscode,wasm,webpack,windows,yarn)](https://skillicons.dev)
+## Main
+[![My Skills](https://skillicons.dev/icons?i=nextjs,react,tailwind,css,ts,jest,nodejs,npm,git,docker,postgres,vscode)](https://skillicons.dev)
+
+## Complimentary
+[![My Skills](https://skillicons.dev/icons?i=aws,bash,codepen,discord,figma,github,githubactions,gmail,html,js,kubernetes,latex,linkedin,linux,md,notion,p5js,ps,postman,powershell,raspberrypi,redhat,redis,robloxstudio,rust,stackoverflow,sequelize,svg,threejs,twitter,ubuntu,vercel,visualstudio,wasm,webpack,windows,yarn)](https://skillicons.dev)
 
 ----------
 
